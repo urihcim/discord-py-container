@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim
+FROM python:3.15.3-slim
 
 ENV VIRTUAL_ENV=/opt/venv \
     PATH=/opt/venv/bin:$PATH \
